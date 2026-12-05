@@ -9,6 +9,7 @@ h3{font-size:25px;color:#0b6879;margin:0 0 9px} b,strong{color:#0b6879} small,.m
 .quote{font-size:34px;line-height:1.36;letter-spacing:-.35px}.result{font-size:29px;line-height:1.42;margin:10px 0}
 .chart{margin-top:20px;display:grid;grid-template-columns:385px 407px 1fr;align-items:center;gap:28px 13px}.bar{height:27px;background:#627b87}.alt{background:#0b6879}.val{font-weight:bold;font-variant-numeric:tabular-nums}.note{font-size:23px;color:#4b606a}.legend{margin-top:19px;font-size:25px}.atend{margin-top:43px}.cap{font-size:21px;color:#4b606a;margin:0 0 11px}.qslide h2{margin-bottom:26px}
 .p02{padding-top:40px}.p02 .quote{font-size:29px;line-height:1.28}.p02 h2{margin-bottom:18px}
+.summary h2{margin-bottom:52px}.summary p{font-size:36px;line-height:1.35;max-width:1070px}.summary .line{margin:34px 0}
 @media print{html,body{background:white}section{margin:0}section:last-child{break-after:auto}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
 <section><h1>Построение поисковых задач<br>по графу научных цитирований</h1><h3>Цель работы</h3><p class="goal">Автоматически формировать вопросы с известными целевыми статьями для оценки полноты научного поиска.</p><div class="author">Никита Гуляков　·　Научный руководитель — Роман Ищенко</div></section>
@@ -385,4 +386,10 @@ h3{font-size:25px;color:#0b6879;margin:0 0 9px} b,strong{color:#0b6879} small,.m
 <g font-size="35" font-weight="bold"><text x="925" y="96" fill="#153342">4 из 32</text><text x="925" y="225" fill="#087181">17 из 32</text></g>
 <circle cx="10" cy="301" r="6.5" fill="#087181"/><text x="27" y="308" font-size="20" fill="#4b606a">Статья отвечает на вопрос по оценке модели</text>
 </svg></section>
+<section class="summary">
+<h2>Итоги</h2>
+<p>Получено <strong>45 поисковых вопросов</strong> с целевыми статьями, размеченными моделью по полным текстам.</p>
+<div class="line"></div>
+<p>При равном числе проверок переход по цитированиям позволил найти <strong>17 из 32</strong> пропущенных пар «вопрос — статья», продолжение выдачи BM25 — <strong>4 из 32</strong>.</p>
+</section>
 </html>
